@@ -17,11 +17,6 @@ The pipeline continuously replicates transactional data from RDS into Redshift e
 ![Architecture Diagram](Docs/architecture.jpg)
 
 
-
-
-
-
-
 Amazon RDS PostgreSQL – Transactional database (source)
 
 Airbyte on Minikube – Replication service (incremental sync)
