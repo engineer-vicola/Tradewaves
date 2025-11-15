@@ -14,7 +14,7 @@ The pipeline continuously replicates transactional data from RDS into Redshift e
 
 
 # Architecture
-![Architecture Diagram](Docs/architecture.jpg)
+![Architecture Diagram](Docs/architecture_tradewaves.png)
 
 
 Amazon RDS PostgreSQL – Transactional database (source)
