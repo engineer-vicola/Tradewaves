@@ -1,20 +1,11 @@
 # Tradewaves Data Pipeline
 
 This project demonstrates a production-style ETL pipeline built on modern data engineering tools.
-
-- **Infrastructure**: Provisioned with Terraform on AWS.
-
-- **Orchestration**: Airbyte, deployed within a Minikube cluster.
-
-- **Source System**: Amazon RDS PostgreSQL (transactional data).
-
-- **Destination**: Amazon Redshift (analytics warehouse).
-
 The pipeline continuously replicates transactional data from RDS into Redshift ensuring that analytics teams always have access to fresh and reporting-ready datasets. This setup models how real-world companies sync application databases with cloud data warehouses for reporting, BI and decision-making.
 
 
 # Architecture
-![Architecture Diagram](Docs/architecture_tradewaves.png)
+![Architecture Diagram](Docs/new_architecture.png)
 
 
 Amazon RDS PostgreSQL – Transactional database (source)
